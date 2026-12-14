@@ -1,13 +1,13 @@
 {
-  "manifestVersion": "2027-01-01T00:00:00Z",
+  "manifestVersion": "2027-01-01T00:01:00Z",
   "years": [
     {
       "year": 2027,
       "labelEn": "New Calendar",
       "labelUr": "نیا کیلنڈر",
       "file": "2027.txt",
-      "version": "2027-01-01T00:00:00Z",
-      "sizeBytes": 10148928
+      "version": "2027-01-01T00:01:00Z",
+      "sizeBytes": 8684460
     },
     {
       "year": 2026,
