@@ -1,21 +1,21 @@
 {
-  "manifestVersion": "2026-07-01T00:00:00Z",
+  "manifestVersion": "2027-01-01T00:00:00Z",
   "years": [
     {
-      "year": 2026,
+      "year": 2027,
       "labelEn": "New Calendar",
       "labelUr": "نیا کیلنڈر",
-      "file": "2026.txt",
-      "version": "2026-07-01T00:00:00Z",
-      "sizeBytes":  10148928
+      "file": "2027.txt",
+      "version": "2027-01-01T00:00:00Z",
+      "sizeBytes": 10148928
     },
     {
-      "year": 2025,
+      "year": 2026,
       "labelEn": "Old Calendar",
       "labelUr": "پرانا کیلنڈر",
-      "file": "2025.txt",
-      "version": "2025-01-01T00:00:00Z",
-      "sizeBytes":  18424556
+      "file": "2026.txt",
+      "version": "2026-07-01T00:00:00Z",
+      "sizeBytes": 10148928
     }
   ]
 }
